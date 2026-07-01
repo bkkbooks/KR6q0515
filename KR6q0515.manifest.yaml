@@ -1,0 +1,207 @@
+canonical_identifier: bkk:krp/KR6q0515/v1
+canonical_location: https://kanripo.org/bkk/KR6q0515/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 北京楚林禪師語錄
+  identifiers:
+    alt_id:
+    - J37nB390
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J37/J37nB390.xml
+    old_id: J37nB390
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0515_000.yaml, hash: 'sha256:e2602de0410a0caa277ced2337a31474d3f0d038d4d0d90ef40c05510bfd933a'}
+  - {seq: 1, filename: KR6q0515_001.yaml, hash: 'sha256:fb05fffa28db7a61301a95b55db79c54c6f537a91886d2807b5b9831d2286dcc'}
+  - {seq: 2, filename: KR6q0515_002.yaml, hash: 'sha256:fb0443f54d7ee8163090868d02d51d3f4d8c5e26ba4a335fc4bd0f11d3e92934'}
+  - {seq: 3, filename: KR6q0515_003.yaml, hash: 'sha256:7503c1ba28d542a3d5984078b68d1cf3e3754f76a920a60f7f56da6b0414c7ee'}
+  - {seq: 4, filename: KR6q0515_004.yaml, hash: 'sha256:d07b367196036371c6c2b7eb2a7577fcee6d9ad643973a5b63fe9ef3621bbb7a'}
+  - {seq: 5, filename: KR6q0515_005.yaml, hash: 'sha256:8e33d9f9384941ebc10660c917567cbd5f326c4a4a5a096400e6b1a46ad42140'}
+  - {seq: 6, filename: KR6q0515_006.yaml, hash: 'sha256:92e265a53fa3cecce453b173700127a88ba8fb224a163d17bb69dc091bc4c05e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0515_000.markers.yaml, hash: 'sha256:f76270550c6a712f37045c9a3bb435b1d0e984495c7f64d01a497a4e87ded576'}
+  - {seq: 1, role: markers, filename: assets/KR6q0515_001.markers.yaml, hash: 'sha256:78f8a4b6817ef5ccb6cea09e8a46f850681c2f650a7d44db2cef0130a439ee9e'}
+  - {seq: 2, role: markers, filename: assets/KR6q0515_002.markers.yaml, hash: 'sha256:eca1e320c1c6d6f8090ecc9bbf7ce6d42e1a160f6646821c2987f844edc65059'}
+  - {seq: 3, role: markers, filename: assets/KR6q0515_003.markers.yaml, hash: 'sha256:91e420ad422956ffd1093df629d18ef6047f571b70b7a27dcc7ba92dc753bf52'}
+  - {seq: 4, role: markers, filename: assets/KR6q0515_004.markers.yaml, hash: 'sha256:99763d132905a8a73fb109b91afdd464333aff656c1c9e583b4cf6c3f65f4d96'}
+  - {seq: 5, role: markers, filename: assets/KR6q0515_005.markers.yaml, hash: 'sha256:4225ab28c83140f4e334549591f20e51743afcc5795255dac61add381492d16a'}
+  - {seq: 6, role: markers, filename: assets/KR6q0515_006.markers.yaml, hash: 'sha256:dd5591cdf48a69c1bcfb1dd9a66c55c59008107e7713709ee73f81e520a9659e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0515_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0515_J_000-mulu-2
+    span:
+    - front
+    - 760
+    - 760
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0515_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 6897
+  label: 楚林上睿禪師住潭州南雲興化禪林語錄卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0515_J_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 住潭州南雲興化禪林語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0515_J_001-mulu-2
+    span:
+    - body
+    - 3433
+    - 3433
+  label: 住南雲光山毘盧禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0515_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 4953
+  label: '楚林上睿禪師住郢州潼泉山法興禪寺語錄卷之
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0515_J_002-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 住郢州潼泉山法興禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0515_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 4669
+  label: '楚林上睿禪師住郢州潼泉山法興禪寺語錄卷之
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0515_J_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 住郢州潼泉山法興禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0515_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 6022
+  label: 楚林上睿禪師住北京慈明寺一門語錄卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0515_J_004-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 住北京慈明寺一門語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0515_J_004-mulu-2
+    span:
+    - body
+    - 2505
+    - 2505
+  label: 住北京翊教寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0515_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 4379
+  label: 楚林上睿禪師語錄卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0515_J_005-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 頌古一
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0515_J_006-juan-start
+    span:
+    - body
+    - 0
+    - 4207
+  label: 楚林上睿禪師語錄卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0515_J_006-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 頌古二
+  type: mulu
+  level: 1
+hash: sha256:e858dafffa8d969463342125515b257631d93f4ea128a1d83f783e131f0a0b84
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
