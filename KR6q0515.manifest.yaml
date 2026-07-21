@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0515_000.yaml, hash: 'sha256:3879d5c5854f2152a1c248c52ceb8b1654bb4beaf72b16559df9c2dbcf306a19'}
+  - {seq: 0, filename: KR6q0515_000.yaml, hash: 'sha256:2da8b27182f05a03ca4a6a80ce69de1aca1eb66a36de745f741e661e53341c7e'}
   - {seq: 1, filename: KR6q0515_001.yaml, hash: 'sha256:164a68e015f03e6fdb86e6a4cb2c454165681eae466b4520fd1a637e6ff01bc3'}
   - {seq: 2, filename: KR6q0515_002.yaml, hash: 'sha256:e1680f1b8c140ffe3e8c878b35df4a4d49b7d245da07981163bf6f62fe2d4be0'}
   - {seq: 3, filename: KR6q0515_003.yaml, hash: 'sha256:7fc6b9bbdb374522ca16eb0860e6753d949b900955ac1e5fd2ee274b4da5d56d'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6q0515_005.yaml, hash: 'sha256:84cae684e35e56071312a2733a6ca509b5a7844854206b958557e37787b83f5c'}
   - {seq: 6, filename: KR6q0515_006.yaml, hash: 'sha256:2bde2a5980d312e47a5f826ae19aa590caaf5c89f3590b4f3e20ad43acdcbfc0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0515_000.markers.yaml, hash: 'sha256:fcac4e3727b127c09340b61585b00bb90d791e24eb43c4f3fe6ae7704a6dc6a5'}
+  - {seq: 0, role: markers, filename: assets/KR6q0515_000.markers.yaml, hash: 'sha256:6f5a9db6c7b00eea4e7628430e5b635124bb928d2981fdbd36140735f7556a73'}
   - {seq: 1, role: markers, filename: assets/KR6q0515_001.markers.yaml, hash: 'sha256:892dfe6f61aa39ae10cddb5722aa08ba5cda4eed83cbed7864f3a88d004a383f'}
   - {seq: 2, role: markers, filename: assets/KR6q0515_002.markers.yaml, hash: 'sha256:e2fdd0ec7b97d77cd24f8532680b0d9f43c3dc1ccbac4af0ef1ea5e89b4663dc'}
   - {seq: 3, role: markers, filename: assets/KR6q0515_003.markers.yaml, hash: 'sha256:f42706ca2dabd8b131e0fa897955ae4d744dd8a2143f9497766b2a94d2165b21'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0515_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0515_J_000-mulu-2
     span:
-    - front
+    - body
     - 760
     - 760
   label: 目錄
@@ -201,7 +201,7 @@ table_of_contents:
   label: 頌古二
   type: mulu
   level: 1
-hash: sha256:667c2a76e3a99b0d070ad3dfe8f620c805b1f8fef80b20b6a1a68203c17e84ba
+hash: sha256:a13130b6f3040ea140b3490d6f9897f9096ad6fbc2cc95deb24dc3e6d90cc96d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

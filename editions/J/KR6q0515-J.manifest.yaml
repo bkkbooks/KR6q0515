@@ -19,7 +19,7 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0515_000-J.yaml, hash: 'sha256:ce6bf947e5e8f65cafca45a74ec7330e19b9668471edf1d11d87faf500078bd5'}
+  - {seq: 0, filename: KR6q0515_000-J.yaml, hash: 'sha256:f16ca74c679452464f1958823f42deb340a720f24d6cb12a0baf338db04b0f3b'}
   - {seq: 1, filename: KR6q0515_001-J.yaml, hash: 'sha256:0c16880e0871f730e15f5e999b5ff4352408e451578bd3772d5130583ada2a54'}
   - {seq: 2, filename: KR6q0515_002-J.yaml, hash: 'sha256:7803f2b594055907c16c7a292cf4b7faad15430865151c543a58cb0fc4c82364'}
   - {seq: 3, filename: KR6q0515_003-J.yaml, hash: 'sha256:d349b03a58d6c829df7633dbadcec4ccdbbc1b1d2a276b29bb1862a682febffd'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6q0515_005-J.yaml, hash: 'sha256:1c2212952c334e5334b377e1f30662e95e7fc0d6491c5ed94445ef4b5124e00a'}
   - {seq: 6, filename: KR6q0515_006-J.yaml, hash: 'sha256:4bedd3dbeaa0a6d51c158be20710646c76dc11b876e9155ffc6c06ecabbdc216'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0515_000-J.markers.yaml, hash: 'sha256:fda0cb744cf2c0dba14b9cf7d657006462e45c1cbb90b3f6624add629da88c70'}
+  - {seq: 0, role: markers, filename: assets/KR6q0515_000-J.markers.yaml, hash: 'sha256:e403538f5a304d66a8140682c8aebfa7c92010a51d562f78be1950ed049ca404'}
   - {seq: 1, role: markers, filename: assets/KR6q0515_001-J.markers.yaml, hash: 'sha256:f2553a59c81a929fd5220bf52102a671e043d0a1732bde642db94c94b2fd3427'}
   - {seq: 2, role: markers, filename: assets/KR6q0515_002-J.markers.yaml, hash: 'sha256:f04ff169419fb7f91b331a0997eeef980d8391159f6a799da852b35551ad4e56'}
   - {seq: 3, role: markers, filename: assets/KR6q0515_003-J.markers.yaml, hash: 'sha256:94bb634ece431c5a0af0683898ca6723a2246c2c1cd4e1a917e326efdc02aeb9'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0515_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0515_J_000-mulu-2
     span:
-    - front
+    - body
     - 760
     - 760
   label: 目錄
@@ -199,4 +199,4 @@ table_of_contents:
   label: 頌古二
   type: mulu
   level: 1
-hash: sha256:7bb90a86e84981607054dce167c2031690e81388357d5b6befc1277cc19778df
+hash: sha256:4f236ac82bd14bef372e1a755883b819848381a711f53583e01dc211d832d556
